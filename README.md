@@ -45,6 +45,7 @@ Below is a structured overview of leading commercial food-safety, audit, and HAC
 | **[ComplianceMate](https://compliancemate.com/)** | IoT-driven food safety platform providing continuous monitoring and real-time alerts for temperature compliance. | **$2M–$5M Est. Revenue** | Custom hardware/software subscription | No public free trial; demo environment available |
 | **[FoodDocs](https://www.fooddocs.com/)** | AI-assisted HACCP plan builder and digital food safety system for compliance automation. | **$1M Est. Revenue** | Starting from $84/site/month (billed annually) | **14-Day Free Trial** (Full feature access, no credit card required) |
 | **[HACCP Now](https://www.haccpnow.co.uk/)** | Digital HACCP compliance tool enabling small food businesses to generate and maintain HACCP documentation. | **<$1M Est. Revenue** | Starting from £15 (~$20)/month | **7-Day Free Trial** available |
+| **[Pack Hygiène Restaurant](https://pack-hygiene-restaurant.fr/)** | Restaurant hygiene app (France): temperature logs, cleaning plan, receiving, stock, labels and food safety plan (PMS), with signed and dated records and timestamped PDF export for inspections. iPhone and web. | Small independent vendor (revenue not disclosed) | See website | Free trial, no credit card required; free printable templates |
 
 ---
 
